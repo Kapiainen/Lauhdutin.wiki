@@ -21,7 +21,7 @@ This skin may work with earlier Rainmeter and/or Python versions, but such confi
 
 - Click on **Plateforms** and browse for your **steam folder** and **profile's userdata folder**
 
-![](http://i.imgur.com/undefined.png)
+![](http://i.imgur.com/e0OVeFV.png)
 
 - Click save then Exit
 
