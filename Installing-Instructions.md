@@ -12,12 +12,15 @@ This skin may work with earlier Rainmeter and/or Python versions, but such confi
 - Download a [release](https://github.com/Kapiainen/Lauhdutin/releases).
 
 - Extract the **Lauhdutin** folder into your **\Rainmeter\Skins** folder.
+
 ![](http://i.imgur.com/tdPdHc2.png)
 
 - Refresh Rainmeter and Load **Main.ini** inside Lauhdutin then click on the Gear Icon in the corner 
+
 ![](http://i.imgur.com/m9Y6enY.png)
 
 - Click on **Plateforms** and browse for your **steam folder** and **profile's userdata folder**
+
 ![](http://i.imgur.com/undefined.png)
 
 - Click save then Exit
